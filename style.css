@@ -1,0 +1,53 @@
+body {
+
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.foto-perfil {
+    width: 90px;
+    height: 120px;
+    border: 2px solid white;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.foto-perfil span {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+header {
+
+    
+    background: #526D82 !important;
+    color: rgb(255, 255, 255);
+    border-radius: 12px 12px 0 0 !important;
+    border-bottom: 5px solid #1f3f60;
+
+}
+
+
+header h1 
+{ font-size: 2rem; margin-bottom: 4px; }
+section
+{ margin: 24px 0; }
+section h2 {
+
+    color: #7cc8cd;
+    border-bottom: 2px solid #615fa8;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+}
+table { width: 100%; border-collapse: collapse; }
+
+th, td { padding: 10px 14px; border: 1px solid #D0D8E8; }
+
+th { background: #EEF2F8; text-align: left; }
+
+tr:nth-child(even) { background: #F9FAFD; }
